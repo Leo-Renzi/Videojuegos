@@ -4,6 +4,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 VisualStudioVersion = 17.14.36705.20 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Videojuegos.Movil", "..\Videojuegos.Movil\Videojuegos.Movil.csproj", "{D4E62DB7-6CC6-455D-11A8-EB17C8BD70FE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F1A98E6C-5776-2430-DA11-794A7AE510BC} = {F1A98E6C-5776-2430-DA11-794A7AE510BC}
+	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Videojuegos.Shared", "..\Videojuegos.Shared\Videojuegos.Shared.csproj", "{9BB1EDC6-0439-8E04-F621-506B1DB7240F}"
 EndProject
